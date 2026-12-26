@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+
+# Databases / caches
+*.db
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+
+# OS / editors
+.DS_Store
